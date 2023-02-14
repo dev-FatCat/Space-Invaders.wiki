@@ -1,0 +1,1 @@
+To move your ship, use the arrow keys. To shoot, press the spacebar
